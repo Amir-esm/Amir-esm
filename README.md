@@ -1,7 +1,7 @@
 # Hi, I'm Amir 👋
 
-Computer Science student (B.Sc.) at **TU Darmstadt**, final semester.
-Currently writing my bachelor thesis in **Implementation Security**.
+IT-Security student (M.Sc.) at **TU Darmstadt**.
+Just finished my bachelors in Computer Science (my bachelor thesis in **Implementation Security**).
 
 ---
 
@@ -10,7 +10,7 @@ Currently writing my bachelor thesis in **Implementation Security**.
 During my studies I discovered a strong interest in IT security —
 which led me to orient my studies in this direction.
 
-My thesis topic:
+My thesis topic (B.Sc.):
 > *Efficient Identification of Leakage-Causing Probes —
 > Enhancing Simulation-Based Leakage Detection*
 
@@ -37,8 +37,7 @@ Everything here reflects what I am actively exploring and building.
 
 ## 🌱 Currently Learning
 
-- Network & Linux fundamentals (TryHackMe)
-- Python scripting for security tooling
+- AI Security
 - Network Security
 
 ---
