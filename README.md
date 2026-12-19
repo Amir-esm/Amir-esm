@@ -1,43 +1,40 @@
 # Hi, I'm Amir 👋
 
-Computer Science student (B.Sc., final semester) and working student in
-**framework development and cloud infrastructure**, based in Germany.
-I'm building my path into **IT security**, with a focus on
+IT-Security student (M.Sc.) at **TU Darmstadt** and working student in
+**cyber security for embedded systems** at **OHP** in Rodgau.
+I hold a B.Sc. in Computer Science (2026) and focus on
 **securing AI agents and LLM applications**.
 
 ---
 
 ## 🎓 About Me
 
-During my studies I discovered a strong interest in IT security,
-which led me to orient my studies in this direction.
+During my bachelor's I discovered a strong interest in IT security,
+which led me to continue with a master's in IT Security.
 
-My bachelor thesis:
+My bachelor thesis (B.Sc., completed September 2026):
 > *Efficient Identification of Leakage-Causing Probes —
 > Enhancing Simulation-Based Leakage Detection*
 
-In short: I work on finding minimal sets of circuit nodes that leak
+In short: I worked on finding minimal sets of circuit nodes that leak
 secret information in cryptographic hardware, extending the
 [PROLEAD](https://github.com/ChairImpSec/PROLEAD) framework.
-
-At work I build framework components and cloud infrastructure and services,
-which gives me a practical view of how real systems are deployed and operated.
 
 ---
 
 ## 🔐 Focus Areas
 
 - **AI agent & LLM application security**: prompt injection, insecure tool use,
-  excessive agency, data leakage
-- **Cloud & infrastructure security**
-- **Hardware & implementation security**: side-channel analysis (thesis)
+  excessive agency, data leakage, with a focus on small teams adopting AI agents
+- **Embedded systems security**
+- **Hardware & implementation security**: side-channel analysis
 
 ---
 
 ## 🚀 Currently
 
-- Writing my bachelor thesis in implementation security
-- Working student in framework development and cloud infrastructure
+- M.Sc. IT Security at TU Darmstadt (since October 2026)
+- Working student in cyber security for embedded systems at OHP
 - Building a hands-on portfolio on AI agent security
 
 ---
@@ -69,7 +66,7 @@ the attack, and the mitigation:
 I'm always happy to connect with people active in security, whether
 you're a student, researcher, or professional.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amir%20Esmaeili-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/amirmohammad-esmaeili-6961441b6)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amir%20Esmaeili-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/amir-esmaeili-6961441b6/)
 
 ---
 
